@@ -1,0 +1,5 @@
+.pi/
+.rumdl_cache/
+node_modules/
+*.tgz
+ai-slop-report.json

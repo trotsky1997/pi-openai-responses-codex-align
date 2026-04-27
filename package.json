@@ -1,0 +1,26 @@
+{
+	"name": "pi-openai-responses-codex-align",
+	"version": "0.1.0",
+	"description": "Pi package that aligns openai-responses request defaults with openai-codex-responses.",
+	"type": "module",
+	"license": "MIT",
+	"keywords": [
+		"pi-package",
+		"pi-extension",
+		"pi",
+		"openai-responses",
+		"codex"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/trotsky1997/pi-openai-responses-codex-align.git"
+	},
+	"peerDependencies": {
+		"@mariozechner/pi-coding-agent": "*"
+	},
+	"pi": {
+		"extensions": [
+			"./extensions/*.ts"
+		]
+	}
+}
